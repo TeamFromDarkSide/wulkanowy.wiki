@@ -1,0 +1,1 @@
+https://github.com/TeamFromDarkSide/wulkanowy/actions/workflows/gradle.yml/badge.svg?branch=develop&event=deployment_status
